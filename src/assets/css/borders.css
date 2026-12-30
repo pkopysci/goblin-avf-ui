@@ -1,0 +1,42 @@
+.border-none {
+  border: none;
+}
+
+.border-bottom {
+  border-bottom: 1px solid var(--clr-surface-tonal-a40);
+}
+
+.border-right {
+  border-right: 1px solid var(--clr-surface-tonal-a40);
+}
+
+.border-top {
+  border-top: 1px solid var(--clr-surface-tonal-a40);
+}
+
+.border-left {
+  border-left: 1px solid var(--clr-surface-tonal-a40);
+}
+
+.border {
+  border: 1px solid var(--clr-surface-tonal-a40);
+}
+
+.square {
+  border-radius: 0;
+}
+.border-round-5 {
+  border-radius: 5px;
+}
+
+.border-round-10 {
+  border-radius: 10px;
+}
+
+.border-round-15 {
+  border-radius: 15px;
+}
+
+.border-round-20 {
+  border-radius: 20px;
+}

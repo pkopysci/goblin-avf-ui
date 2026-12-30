@@ -1,0 +1,185 @@
+@import './reset.css';
+@import './lato-styles.css';
+@import './fontawesome/css/fontawesome.min.css';
+@import './fontawesome/css/solid.min.css';
+@import './fontawesome/css/brands.min.css';
+@import './css/colors.css';
+@import './css/borders.css';
+@import './css/padding.css';
+@import './css/margin.css';
+@import './css/borders.css';
+@import './css/font-size.css';
+@import './css/flex-layout.css';
+
+/*----------------------------------------
+/* Standardized headers & texts
+*----------------------------------------*/
+
+html {
+  font-family: 'Lato';
+  font-weight: 300;
+  height: 100%;
+}
+
+body {
+  font-family: 'Lato';
+  background: var(--clr-surface-a0);
+  color: var(--clr-light-a0);
+  height: 100%;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--clr-light-a0);
+}
+
+/*----------------------------------------
+/* Interactive Elements
+*----------------------------------------*/
+
+button {
+  font-size: 1.5rem;
+  color: var(--clr-light-a0);
+  background: var(--clr-surface-a20);
+  border: solid 1px var( --clr-surface-a30);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:active {
+  background: var(--clr-primary-a0);
+}
+
+.button-danger {
+  background: var(--clr-alert-a0);
+  font-weight: bold;
+}
+
+.close-button {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: none;
+  font-size: 2rem;
+}
+
+.source-button {
+    min-width: 200px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.8rem;
+}
+
+.source-button i {
+    font-size: 4rem;
+}
+
+.remote-button {
+  width: 100px;
+  height: 100px;
+}
+
+.color-buttons-button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+}
+
+.horizontal-activity {
+  max-width: 90vw;
+  overflow-x: scroll;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.vertical-activity {
+  max-height: 75vh;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.column-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  width: 65%;
+  gap: 30px;
+}
+
+/* when the gridCard prop is set to true */
+.grid-card {
+  display: flex;
+  width: 250px;
+  height: 200px;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.error {
+  z-index: 1000;
+}
+.warning {
+  z-index: 999;
+}
+.notice {
+  z-index: 998;
+}
+
+.Vue-Toastification__toast-body {
+  font-size: 2em !important;
+}
+
+#app {
+  height: 100vh;
+}
+
+/*----------------------------------------
+* animations
+*----------------------------------------*/
+
+.fade-in {
+  animation: fadeIn 0.5s;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.v-enter-active,
+.v-leave-active {
+  transition: opacity 0.25s ease;
+}
+
+.v-enter-from,
+.v-leave-to {
+  opacity: 0;
+}

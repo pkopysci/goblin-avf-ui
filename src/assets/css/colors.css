@@ -1,0 +1,135 @@
+:root {
+  /** Base colors */
+  --clr-dark-a0: #000000;
+  --clr-light-a0: #ecf7ff;
+
+  /** Theme primary colors */
+  --clr-primary-a0: #97c2df;
+  --clr-primary-a10: #a1c8e2;
+  --clr-primary-a20: #accee6;
+  --clr-primary-a30: #b6d4e9;
+  --clr-primary-a40: #c1daec;
+  --clr-primary-a50: #cbe0ef;
+
+  /** Theme surface colors */
+  --clr-surface-a0: #121212;
+  --clr-surface-a10: #252525;
+  --clr-surface-a20: #393939;
+  --clr-surface-a30: #4f4f4f;
+  --clr-surface-a40: #666;
+  --clr-surface-a50: #7d7d7d;
+
+  /** Theme tonal surface colors */
+  --clr-surface-tonal-a0: #1d2023;
+  --clr-surface-tonal-a10: #303335;
+  --clr-surface-tonal-a20: #434649;
+  --clr-surface-tonal-a30: #585b5d;
+  --clr-surface-tonal-a40: #6e7073;
+  --clr-surface-tonal-a50: #8f8858788f96;
+
+  /** Theme alert colors */
+  --clr-alert-a0: #f5710c;
+  --clr-alert-a10: #fa8231;
+  --clr-alert-a20: #fe924c;
+  --clr-alert-a30: #ffa265;
+  --clr-alert-a40: #ffb17e;
+  --clr-alert-a50: #ffc198;
+}
+
+.bg-surface-a0 {
+  background-color: var(--clr-surface-a0);
+}
+.bg-surface-a10 {
+  background-color: var(--clr-surface-a10);
+}
+.bg-surface-a20 {
+  background-color: var(--clr-surface-a20);
+}
+.bg-surface-a30 {
+  background-color: var(--clr-surface-a30);
+}
+.bg-surface-a40 {
+  background-color: var(--clr-surface-a40);
+}
+.bg-surface-a50 {
+  background-color: var(--clr-surface-a50);
+}
+
+.bg-alert {
+  background-color: var(--clr-alert-a0);
+}
+.bg-ok {
+  background-color: var(--clr-primary-a0);
+}
+.bg-light {
+  background-color: var(--clr-light-a0);
+}
+.bg-dark {
+  background-color: var(--clr-dark-a0);
+}
+
+.alert-a0 {
+  color: var(--clr-alert-a0);
+}
+.alert-a10 {
+  color: var(--clr-alert-a10);
+}
+.alert-a20 {
+  color: var(--clr-alert-a20);
+}
+.alert-a30 {
+  color: var(--clr-alert-a30);
+}
+.alert-a40 {
+  color: var(--clr-alert-a40);
+}
+.alert-a50 {
+  color: var(--clr-alert-a50);
+}
+
+.primary-a0 {
+  color: var(--clr-primary-a0);
+}
+.primary-a10 {
+  color: var(--clr-primary-a10);
+}
+.primary-a20 {
+  color: var(--clr-primary-a20);
+}
+.primary-a30 {
+  color: var(--clr-primary-a30);
+}
+.primary-a40 {
+  color: var(--clr-primary-a40);
+}
+.primary-a50 {
+  color: var(--clr-primary-a50);
+}
+
+.light {
+  color: var(--clr-light-a0);
+}
+.dark {
+  color: var(--clr-dark-a0);
+}
+.alert {
+  color: var(--clr-alert-a0);
+}
+.ok {
+  color: var(--clr-primary-a0);
+}
+
+.backdrop-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.blur-overlay {
+  backdrop-filter: blur(10px);
+}
+
+.bg-nav {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.bg-none {
+  background: none;
+}
